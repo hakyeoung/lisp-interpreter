@@ -1,0 +1,19 @@
+(= v (vector 3 8 1 9 4))
+v
+(vlen v)
+(vref v 3)
+
+(= sum (lambda (vec i)
+  (if (== i (vlen vec)) 0
+      (+ (vref vec i) (sum vec (+ i 1))))))
+(sum v 0)
+
+(= vmax (lambda (vec i best)
+  (cond ((== i (vlen vec)) best)
+        ((> (vref vec i) best) (vmax vec (+ i 1) (vref vec i)))
+        (else (vmax vec (+ i 1) best)))))
+(vmax v 1 (vref v 0))
+
+(= m (vector (vector 1 2) (vector 3 4)))
+m
+(vref (vref m 1) 0)

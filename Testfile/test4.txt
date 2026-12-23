@@ -1,0 +1,11 @@
+(/ 10 0)
+(+ 1 #t)
+(if 3 1 2)
+(&& 1 #t)
+(vref (vector 1 2) 5)
+(vlen 3)
+(car 5)
+(+ 1)
+((lambda (x) x) 1 2)
+undefinedvar
+(+ 1 2)

@@ -1,0 +1,7 @@
+(= fact (lambda (n)
+  (if (< n 2) 1 (* n (fact (- n 1))))))
+(fact 10)
+
+(= twice (lambda (f x) (f (f x))))
+(= square (lambda (x) (* x x)))
+(twice square 3)
